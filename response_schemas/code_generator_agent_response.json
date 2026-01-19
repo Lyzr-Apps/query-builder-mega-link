@@ -1,0 +1,53 @@
+{
+  "agent_name": "Code Generator Agent",
+  "agent_id": "696df02ae1e4c42b224b0e1f",
+  "agent_purpose": "code_generator",
+  "description": "Generates HTML/CSS code from natural language descriptions with preview-ready output, design notes, and improvement suggestions",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "html": "string",
+      "css": "string",
+      "preview_ready": "boolean",
+      "design_notes": "string",
+      "improvements_made": [
+        "any"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "html": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Sample Landing Page</title>\n</head>\n<body>\n    <header class=\"hero\">\n        <h1 class=\"hero__title\">Welcome to the Sample Page</h1>\n        <p class=\"hero__subtitle\">This is a clean, modern, preview-ready web page example.</p>\n    </header>\n    <main class=\"main-content\">\n        <section class=\"about\">\n            <h2 class=\"about__heading\">About</h2>\n            <p class=\"about__text\">This section demonstrates structured semantic HTML and modern CSS practices.</p>\n        </section>\n    </main>\n    <footer class=\"footer\">\n        <p class=\"footer__text\">&copy; 2024 Sample Company</p>\n    </footer>\n</body>\n</html>",
+      "css": "* {\n    margin: 0;\n    padding: 0;\n    box-sizing: border-box;\n}\n\nbody {\n    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;\n    background: #f9fafb;\n    color: #222;\n    line-height: 1.6;\n}\n\n.hero {\n    background: linear-gradient(120deg, #0073e6 0%, #00b4d8 100%);\n    color: #fff;\n    text-align: center;\n    padding: 3rem 1.5rem;\n}\n\n.hero__title {\n    font-size: 2.5rem;\n    margin-bottom: 0.75rem;\n}\n\n.hero__subtitle {\n    font-size: 1.25rem;\n    opacity: 0.95;\n}\n\n.main-content {\n    max-width: 900px;\n    margin: 2rem auto;\n    padding: 1.5rem;\n}\n\n.about {\n    background: #fff;\n    padding: 1.5rem;\n    border-radius: 8px;\n    box-shadow: 0 2px 8px rgba(0,0,0,0.04);\n}\n\n.about__heading {\n    font-size: 1.5rem;\n    margin-bottom: 0.5rem;\n    color: #0073e6;\n}\n\n.about__text {\n    color: #444;\n}\n\n.footer {\n    background: #222a34;\n    color: #f1f1f1;\n    text-align: center;\n    padding: 1rem 0;\n    margin-top: 2rem;\n}\n\n.footer__text {\n    font-size: 1rem;\n    letter-spacing: 0.02em;\n}\n\n@media (max-width: 600px) {\n    .hero__title {\n        font-size: 1.5rem;\n    }\n    .main-content {\n        padding: 1rem;\n    }\n}",
+      "preview_ready": true,
+      "design_notes": "This sample landing page uses semantic HTML5 tags such as header, main, section, and footer. Modern CSS with gradients, responsive breakpoints, and small visual enhancements (box-shadow, border-radius) provide a clean and attractive presentation. Accessibility and mobile-first practices have been considered.",
+      "improvements_made": []
+    },
+    "metadata": {
+      "agent_name": "Code Generator Agent",
+      "timestamp": "2024-06-05T18:13:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-19T08:51:43.896567",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "html": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Sample Landing Page</title>\n</head>\n<body>\n    <header class=\"hero\">\n        <h1 class=\"hero__title\">Welcome to the Sample Page</h1>\n        <p class=\"hero__subtitle\">This is a clean, modern, preview-ready web page example.</p>\n    </header>\n    <main class=\"main-content\">\n        <section class=\"about\">\n            <h2 class=\"about__heading\">About</h2>\n            <p class=\"about__text\">This section demonstrates structured semantic HTML and modern CSS practices.</p>\n        </section>\n    </main>\n    <footer class=\"footer\">\n        <p class=\"footer__text\">&copy; 2024 Sample Company</p>\n    </footer>\n</body>\n</html>",
+      "css": "* {\n    margin: 0;\n    padding: 0;\n    box-sizing: border-box;\n}\n\nbody {\n    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;\n    background: #f9fafb;\n    color: #222;\n    line-height: 1.6;\n}\n\n.hero {\n    background: linear-gradient(120deg, #0073e6 0%, #00b4d8 100%);\n    color: #fff;\n    text-align: center;\n    padding: 3rem 1.5rem;\n}\n\n.hero__title {\n    font-size: 2.5rem;\n    margin-bottom: 0.75rem;\n}\n\n.hero__subtitle {\n    font-size: 1.25rem;\n    opacity: 0.95;\n}\n\n.main-content {\n    max-width: 900px;\n    margin: 2rem auto;\n    padding: 1.5rem;\n}\n\n.about {\n    background: #fff;\n    padding: 1.5rem;\n    border-radius: 8px;\n    box-shadow: 0 2px 8px rgba(0,0,0,0.04);\n}\n\n.about__heading {\n    font-size: 1.5rem;\n    margin-bottom: 0.5rem;\n    color: #0073e6;\n}\n\n.about__text {\n    color: #444;\n}\n\n.footer {\n    background: #222a34;\n    color: #f1f1f1;\n    text-align: center;\n    padding: 1rem 0;\n    margin-top: 2rem;\n}\n\n.footer__text {\n    font-size: 1rem;\n    letter-spacing: 0.02em;\n}\n\n@media (max-width: 600px) {\n    .hero__title {\n        font-size: 1.5rem;\n    }\n    .main-content {\n        padding: 1rem;\n    }\n}",
+      "preview_ready": true,
+      "design_notes": "This sample landing page uses semantic HTML5 tags such as header, main, section, and footer. Modern CSS with gradients, responsive breakpoints, and small visual enhancements (box-shadow, border-radius) provide a clean and attractive presentation. Accessibility and mobile-first practices have been considered.",
+      "improvements_made": []
+    },
+    "metadata": {
+      "agent_name": "Code Generator Agent",
+      "timestamp": "2024-06-05T18:13:00Z"
+    }
+  }
+}

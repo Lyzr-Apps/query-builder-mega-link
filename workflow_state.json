@@ -1,0 +1,51 @@
+{
+  "workflow_created": true,
+  "agents": [
+    {
+      "name": "Code Generator Agent",
+      "agent_id": "696df02ae1e4c42b224b0e1f",
+      "type": "Single",
+      "status": "created",
+      "response_schema_saved": true,
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.5,
+      "top_p": 0.95
+    }
+  ],
+  "workflow_structure": {
+    "nodes": [
+      {
+        "id": "user_input",
+        "type": "Input",
+        "label": "User Description",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "code_generator_agent",
+        "type": "Agent",
+        "label": "Code Generator Agent",
+        "nodeCategory": "agent",
+        "agent_id": "696df02ae1e4c42b224b0e1f"
+      },
+      {
+        "id": "code_output",
+        "type": "Output",
+        "label": "HTML/CSS Code",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "user_input",
+        "target": "code_generator_agent"
+      },
+      {
+        "source": "code_generator_agent",
+        "target": "code_output"
+      }
+    ]
+  },
+  "created_at": "2026-01-19T00:00:00Z",
+  "last_updated": "2026-01-19T00:00:00Z"
+}

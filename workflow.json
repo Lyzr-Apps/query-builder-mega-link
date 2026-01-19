@@ -1,0 +1,81 @@
+{
+  "workflow": {
+    "name": "HTML/CSS Builder Workflow",
+    "description": "Single agent workflow for converting natural language to HTML/CSS code",
+    "type": "single_agent",
+    "nodes": [
+      {
+        "id": "user_input",
+        "type": "Input",
+        "label": "User Description",
+        "nodeCategory": "input",
+        "position": { "x": 100, "y": 200 },
+        "data": {
+          "description": "User provides natural language description of desired HTML/CSS design"
+        }
+      },
+      {
+        "id": "code_generator_agent",
+        "type": "Agent",
+        "label": "Code Generator Agent",
+        "nodeCategory": "agent",
+        "position": { "x": 400, "y": 200 },
+        "data": {
+          "agent_id": "696df02ae1e4c42b224b0e1f",
+          "agent_name": "Code Generator Agent",
+          "description": "Converts natural language descriptions into clean, semantic HTML and modern CSS code",
+          "provider": "OpenAI",
+          "model": "gpt-4.1",
+          "temperature": 0.5,
+          "top_p": 0.95
+        }
+      },
+      {
+        "id": "code_output",
+        "type": "Output",
+        "label": "HTML/CSS Code",
+        "nodeCategory": "end",
+        "position": { "x": 700, "y": 200 },
+        "data": {
+          "description": "Returns structured JSON with HTML and CSS code ready for preview"
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": "e1",
+        "source": "user_input",
+        "target": "code_generator_agent",
+        "type": "default"
+      },
+      {
+        "id": "e2",
+        "source": "code_generator_agent",
+        "target": "code_output",
+        "type": "default"
+      }
+    ]
+  },
+  "agents": [
+    {
+      "agent_id": "696df02ae1e4c42b224b0e1f",
+      "name": "Code Generator Agent",
+      "type": "Single",
+      "description": "Converts natural language descriptions into clean, semantic HTML and modern CSS code. Maintains conversation context to iterate and refine designs based on user feedback. Outputs complete, valid code ready for preview rendering.",
+      "role": "Expert Frontend Code Generator",
+      "goal": "Generate clean, semantic HTML and modern CSS code based on natural language descriptions. Maintain conversation context to iterate and refine designs. Output valid, preview-ready code in structured JSON format.",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.5,
+      "top_p": 0.95,
+      "features": ["MEMORY"],
+      "response_schema": "response_schemas/code_generator_agent_response.json",
+      "created_at": "2026-01-19T00:00:00Z"
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-01-19T00:00:00Z",
+    "last_updated": "2026-01-19T00:00:00Z",
+    "version": "1.0.0"
+  }
+}
